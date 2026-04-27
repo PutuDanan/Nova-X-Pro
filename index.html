@@ -1,0 +1,738 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Nova X Pro — Innovation in Every Detail</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=SF+Pro+Display:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+  <!-- Using system -apple-system as primary, fallback to clean web fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Mona+Sans:ital,wdth,wght@0,75..125,200..900;1,75..125,200..900&display=swap" rel="stylesheet" />
+</head>
+<body>
+
+  <!-- ===== SCROLL PROGRESS BAR ===== -->
+  <div id="progress-bar" aria-hidden="true"></div>
+
+  <!-- ===== NAVBAR ===== -->
+  <nav id="navbar" role="navigation" aria-label="Main navigation">
+    <div class="nav-inner">
+      <a href="#" class="nav-logo" aria-label="Nova Home">Nova</a>
+      <ul class="nav-links" role="list">
+        <li><a href="#overview">Overview</a></li>
+        <li><a href="#features">Features</a></li>
+        <li><a href="#specs">Specs</a></li>
+        <li><a href="#support">Support</a></li>
+      </ul>
+      <a href="#buy" class="nav-cta">Buy</a>
+      <button class="nav-hamburger" id="nav-hamburger" aria-label="Toggle menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+    <!-- Mobile menu -->
+    <div class="nav-mobile" id="nav-mobile" aria-hidden="true">
+      <a href="#overview">Overview</a>
+      <a href="#features">Features</a>
+      <a href="#specs">Specs</a>
+      <a href="#support">Support</a>
+      <a href="#buy" class="nav-cta-mobile">Buy</a>
+    </div>
+  </nav>
+
+  <!-- ===== HERO SECTION ===== -->
+  <section id="overview" class="hero" aria-labelledby="hero-title">
+    <div class="hero-bg-gradient" aria-hidden="true"></div>
+
+    <div class="hero-content">
+      <p class="hero-eyebrow reveal-up">Introducing</p>
+      <h1 class="hero-title reveal-up" id="hero-title">Nova X Pro</h1>
+      <p class="hero-sub reveal-up">Power. Performance. Perfection.</p>
+      <div class="hero-ctas reveal-up">
+        <a href="#features" class="btn btn-primary">Learn More</a>
+        <a href="#buy" class="btn btn-secondary">Buy Now</a>
+      </div>
+    </div>
+
+    <!-- SVG Phone Illustration -->
+    <div class="hero-phone reveal-scale" id="hero-phone" aria-label="Nova X Pro smartphone illustration">
+      <div class="phone-wrapper">
+        <svg class="phone-svg" viewBox="0 0 320 640" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Nova X Pro phone front view">
+          <!-- Phone body -->
+          <defs>
+            <linearGradient id="phoneBodyGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+              <stop offset="0%" style="stop-color:#2a2a2e;stop-opacity:1" />
+              <stop offset="50%" style="stop-color:#1d1d1f;stop-opacity:1" />
+              <stop offset="100%" style="stop-color:#3a3a3c;stop-opacity:1" />
+            </linearGradient>
+            <linearGradient id="screenGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+              <stop offset="0%" style="stop-color:#0a0a14;stop-opacity:1" />
+              <stop offset="100%" style="stop-color:#0d1020;stop-opacity:1" />
+            </linearGradient>
+            <linearGradient id="wallpaperGrad" x1="0%" y1="0%" x2="100%" y2="120%">
+              <stop offset="0%" style="stop-color:#0057b8;stop-opacity:1" />
+              <stop offset="40%" style="stop-color:#0071e3;stop-opacity:1" />
+              <stop offset="100%" style="stop-color:#5856d6;stop-opacity:1" />
+            </linearGradient>
+            <linearGradient id="sideGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+              <stop offset="0%" style="stop-color:#4a4a4f" />
+              <stop offset="50%" style="stop-color:#8e8e93" />
+              <stop offset="100%" style="stop-color:#4a4a4f" />
+            </linearGradient>
+            <linearGradient id="glassSheen" x1="0%" y1="0%" x2="30%" y2="100%">
+              <stop offset="0%" style="stop-color:#ffffff;stop-opacity:0.07" />
+              <stop offset="100%" style="stop-color:#ffffff;stop-opacity:0" />
+            </linearGradient>
+            <filter id="phoneShadow" x="-20%" y="-10%" width="140%" height="120%">
+              <feDropShadow dx="0" dy="20" stdDeviation="30" flood-color="#0071e3" flood-opacity="0.18"/>
+              <feDropShadow dx="0" dy="40" stdDeviation="50" flood-color="#000000" flood-opacity="0.3"/>
+            </filter>
+            <clipPath id="screenClip">
+              <rect x="24" y="24" width="272" height="592" rx="28" ry="28"/>
+            </clipPath>
+          </defs>
+
+          <!-- Drop shadow layer -->
+          <ellipse cx="160" cy="620" rx="120" ry="16" fill="rgba(0,0,0,0.25)" filter="url(#phoneShadow)"/>
+
+          <!-- Phone chassis -->
+          <rect x="4" y="4" width="312" height="632" rx="52" ry="52" fill="url(#phoneBodyGrad)" />
+
+          <!-- Side sheen -->
+          <rect x="4" y="4" width="312" height="632" rx="52" ry="52" fill="url(#sideGrad)" opacity="0.15"/>
+
+          <!-- Screen bezel -->
+          <rect x="16" y="16" width="288" height="608" rx="42" ry="42" fill="#0a0a0a" />
+
+          <!-- Screen -->
+          <rect x="20" y="20" width="280" height="600" rx="38" ry="38" fill="url(#wallpaperGrad)" />
+
+          <!-- Wallpaper abstract shapes -->
+          <circle cx="240" cy="120" r="90" fill="rgba(255,255,255,0.05)" />
+          <circle cx="80" cy="480" r="120" fill="rgba(88,86,214,0.2)" />
+          <circle cx="200" cy="380" r="60" fill="rgba(0,113,227,0.15)" />
+
+          <!-- Screen shine overlay -->
+          <rect x="20" y="20" width="280" height="600" rx="38" ry="38" fill="url(#glassSheen)"/>
+
+          <!-- Dynamic Island / Notch -->
+          <rect x="110" y="32" width="100" height="28" rx="14" ry="14" fill="#000000" />
+          <!-- Camera dot -->
+          <circle cx="192" cy="46" r="6" fill="#1a1a1f"/>
+          <circle cx="192" cy="46" r="3" fill="#0d1020"/>
+          <circle cx="194" cy="44" r="1" fill="rgba(255,255,255,0.2)"/>
+
+          <!-- Status bar -->
+          <text x="36" y="58" font-family="system-ui" font-size="13" font-weight="600" fill="white" opacity="0.9">9:41</text>
+          <!-- Status icons -->
+          <g opacity="0.9" fill="white">
+            <!-- Signal -->
+            <rect x="236" y="50" width="4" height="8" rx="1" />
+            <rect x="243" y="46" width="4" height="12" rx="1" />
+            <rect x="250" y="42" width="4" height="16" rx="1" />
+            <!-- WiFi arc approx -->
+            <path d="M262 56 Q268 50 274 56" stroke="white" stroke-width="2" fill="none" stroke-linecap="round"/>
+            <path d="M264 60 Q268 56 272 60" stroke="white" stroke-width="2" fill="none" stroke-linecap="round"/>
+            <circle cx="268" cy="63" r="1.5" />
+            <!-- Battery -->
+            <rect x="282" y="47" width="22" height="12" rx="3" stroke="white" stroke-width="1.5" fill="none"/>
+            <rect x="304" y="51" width="3" height="4" rx="1" fill="white"/>
+            <rect x="284" y="49" width="16" height="8" rx="2" fill="white"/>
+          </g>
+
+          <!-- App grid area -->
+          <g opacity="0.85">
+            <!-- Row 1 of app icons -->
+            <rect x="36" y="120" width="52" height="52" rx="14" fill="rgba(255,255,255,0.12)"/>
+            <rect x="102" y="120" width="52" height="52" rx="14" fill="rgba(255,255,255,0.12)"/>
+            <rect x="168" y="120" width="52" height="52" rx="14" fill="rgba(255,255,255,0.12)"/>
+            <rect x="234" y="120" width="52" height="52" rx="14" fill="rgba(255,255,255,0.12)"/>
+            <!-- Row 2 -->
+            <rect x="36" y="190" width="52" height="52" rx="14" fill="rgba(255,255,255,0.08)"/>
+            <rect x="102" y="190" width="52" height="52" rx="14" fill="rgba(255,255,255,0.08)"/>
+            <rect x="168" y="190" width="52" height="52" rx="14" fill="rgba(255,255,255,0.08)"/>
+            <rect x="234" y="190" width="52" height="52" rx="14" fill="rgba(255,255,255,0.08)"/>
+          </g>
+
+          <!-- Widget -->
+          <rect x="36" y="270" width="116" height="116" rx="22" fill="rgba(255,255,255,0.1)" />
+          <text x="94" y="322" text-anchor="middle" font-family="system-ui" font-size="32" font-weight="200" fill="white">72°</text>
+          <text x="94" y="344" text-anchor="middle" font-family="system-ui" font-size="11" fill="rgba(255,255,255,0.6)">Partly Cloudy</text>
+          <rect x="168" y="270" width="116" height="52" rx="16" fill="rgba(255,255,255,0.1)"/>
+          <rect x="168" y="334" width="116" height="52" rx="16" fill="rgba(255,255,255,0.1)"/>
+
+          <!-- Bottom dock area -->
+          <rect x="36" y="520" width="248" height="68" rx="28" fill="rgba(255,255,255,0.08)" />
+          <rect x="52" y="534" width="44" height="44" rx="12" fill="rgba(255,255,255,0.15)"/>
+          <rect x="106" y="534" width="44" height="44" rx="12" fill="rgba(255,255,255,0.15)"/>
+          <rect x="160" y="534" width="44" height="44" rx="12" fill="rgba(255,255,255,0.15)"/>
+          <rect x="214" y="534" width="44" height="44" rx="12" fill="rgba(255,255,255,0.15)"/>
+
+          <!-- Home indicator -->
+          <rect x="126" y="606" width="68" height="4" rx="2" fill="rgba(255,255,255,0.4)"/>
+
+          <!-- Side buttons -->
+          <!-- Volume up -->
+          <rect x="-2" y="160" width="6" height="40" rx="3" fill="url(#sideGrad)"/>
+          <!-- Volume down -->
+          <rect x="-2" y="212" width="6" height="40" rx="3" fill="url(#sideGrad)"/>
+          <!-- Power -->
+          <rect x="316" y="190" width="6" height="60" rx="3" fill="url(#sideGrad)"/>
+
+          <!-- Outer edge sheen -->
+          <rect x="4" y="4" width="312" height="632" rx="52" ry="52"
+                fill="none" stroke="url(#sideGrad)" stroke-width="1.5" opacity="0.6"/>
+        </svg>
+
+        <!-- Floating badge -->
+        <div class="phone-badge">Pro Camera</div>
+      </div>
+    </div>
+
+    <!-- Scroll hint -->
+    <div class="scroll-hint reveal-up" aria-hidden="true">
+      <span>Scroll to explore</span>
+      <svg width="16" height="24" viewBox="0 0 16 24" fill="none">
+        <rect x="1" y="1" width="14" height="22" rx="7" stroke="currentColor" stroke-width="1.5"/>
+        <circle class="scroll-dot" cx="8" cy="8" r="2.5" fill="currentColor"/>
+      </svg>
+    </div>
+  </section>
+
+  <!-- ===== TAGLINE STRIP ===== -->
+  <section class="tagline-strip" aria-label="Product tagline">
+    <p class="reveal-up">Innovation in Every Detail.</p>
+  </section>
+
+  <!-- ===== FEATURES ===== -->
+  <section id="features" aria-label="Product features">
+
+    <!-- Feature 1: Display -->
+    <article class="feature-block feature-right" data-feature="display">
+      <div class="feature-visual">
+        <div class="feature-phone-container">
+          <svg class="feature-phone-svg" viewBox="0 0 260 520" xmlns="http://www.w3.org/2000/svg" aria-label="Display feature illustration">
+            <defs>
+              <linearGradient id="dispGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+                <stop offset="0%" style="stop-color:#ff6b35"/>
+                <stop offset="30%" style="stop-color:#f7c59f"/>
+                <stop offset="60%" style="stop-color:#efefd0"/>
+                <stop offset="100%" style="stop-color:#004e89"/>
+              </linearGradient>
+              <linearGradient id="dispBody" x1="0%" y1="0%" x2="100%" y2="100%">
+                <stop offset="0%" style="stop-color:#e8e8ed"/>
+                <stop offset="100%" style="stop-color:#c7c7cc"/>
+              </linearGradient>
+            </defs>
+            <rect x="3" y="3" width="254" height="514" rx="44" fill="url(#dispBody)"/>
+            <rect x="12" y="12" width="236" height="496" rx="36" fill="#1a1a1e"/>
+            <rect x="15" y="15" width="230" height="490" rx="34" fill="url(#dispGrad)"/>
+            <rect x="90" y="22" width="80" height="22" rx="11" fill="#0a0a0a"/>
+            <rect x="100" y="488" width="60" height="4" rx="2" fill="rgba(0,0,0,0.3)"/>
+            <!-- Sunrise landscape -->
+            <circle cx="130" cy="200" r="50" fill="rgba(255,200,100,0.6)"/>
+            <path d="M15 340 Q80 280 130 300 Q180 320 245 270 L245 490 L15 490 Z" fill="rgba(0,78,137,0.4)"/>
+            <text x="130" y="140" text-anchor="middle" font-family="system-ui" font-size="13" font-weight="500" fill="rgba(255,255,255,0.9)">Super Retina XDR</text>
+            <text x="130" y="160" text-anchor="middle" font-family="system-ui" font-size="10" fill="rgba(255,255,255,0.6)">2796 × 1290 · 460 ppi</text>
+          </svg>
+          <div class="feature-glow feature-glow-orange"></div>
+        </div>
+      </div>
+      <div class="feature-text reveal-left">
+        <span class="feature-chip">Display</span>
+        <h2>Brilliant<br/>Display.</h2>
+        <p>A 6.7-inch Super Retina XDR display with ProMotion adaptive refresh rate up to 120Hz. Every pixel perfectly calibrated for true-to-life color, with peak brightness of 2000 nits for stunning HDR content.</p>
+        <ul class="feature-list">
+          <li>6.7" Super Retina XDR</li>
+          <li>120Hz ProMotion</li>
+          <li>2000 nits Peak Brightness</li>
+          <li>Always-On Display</li>
+        </ul>
+      </div>
+    </article>
+
+    <!-- Feature 2: Performance -->
+    <article class="feature-block feature-left" data-feature="performance">
+      <div class="feature-text reveal-right">
+        <span class="feature-chip">Performance</span>
+        <h2>Unmatched<br/>Speed.</h2>
+        <p>Powered by the Nova A17 Pro chip with a 6-core CPU and 6-core GPU. The 16-core Neural Engine processes 35 trillion operations per second — making machine learning tasks faster and more efficient than ever.</p>
+        <ul class="feature-list">
+          <li>Nova A17 Pro Chip</li>
+          <li>6-Core CPU</li>
+          <li>35T Operations/sec</li>
+          <li>Up to 8GB RAM</li>
+        </ul>
+      </div>
+      <div class="feature-visual">
+        <div class="feature-phone-container">
+          <svg class="feature-phone-svg" viewBox="0 0 260 520" xmlns="http://www.w3.org/2000/svg" aria-label="Performance feature illustration">
+            <defs>
+              <linearGradient id="perfGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+                <stop offset="0%" style="stop-color:#0a0a14"/>
+                <stop offset="100%" style="stop-color:#0d1220"/>
+              </linearGradient>
+              <radialGradient id="chipGlow" cx="50%" cy="50%" r="50%">
+                <stop offset="0%" style="stop-color:#0071e3;stop-opacity:0.6"/>
+                <stop offset="100%" style="stop-color:#0071e3;stop-opacity:0"/>
+              </radialGradient>
+            </defs>
+            <rect x="3" y="3" width="254" height="514" rx="44" fill="#1d1d1f"/>
+            <rect x="12" y="12" width="236" height="496" rx="36" fill="#0a0a0e"/>
+            <rect x="15" y="15" width="230" height="490" rx="34" fill="url(#perfGrad)"/>
+            <rect x="90" y="22" width="80" height="22" rx="11" fill="#000000"/>
+            <!-- Chip glow effect -->
+            <circle cx="130" cy="260" r="100" fill="url(#chipGlow)"/>
+            <!-- Chip grid -->
+            <g stroke="#0071e3" stroke-width="0.5" opacity="0.3">
+              <line x1="30" y1="160" x2="230" y2="160"/>
+              <line x1="30" y1="200" x2="230" y2="200"/>
+              <line x1="30" y1="240" x2="230" y2="240"/>
+              <line x1="30" y1="280" x2="230" y2="280"/>
+              <line x1="30" y1="320" x2="230" y2="320"/>
+              <line x1="30" y1="360" x2="230" y2="360"/>
+              <line x1="70" y1="150" x2="70" y2="370"/>
+              <line x1="110" y1="150" x2="110" y2="370"/>
+              <line x1="150" y1="150" x2="150" y2="370"/>
+              <line x1="190" y1="150" x2="190" y2="370"/>
+            </g>
+            <!-- Central chip -->
+            <rect x="90" y="210" width="80" height="80" rx="8" fill="none" stroke="#0071e3" stroke-width="1.5"/>
+            <rect x="98" y="218" width="64" height="64" rx="5" fill="rgba(0,113,227,0.15)" stroke="#0071e3" stroke-width="0.75"/>
+            <text x="130" y="252" text-anchor="middle" font-family="system-ui" font-size="11" font-weight="700" fill="#0071e3">A17</text>
+            <text x="130" y="268" text-anchor="middle" font-family="system-ui" font-size="8" fill="#0071e3" opacity="0.8">PRO</text>
+            <!-- Paths from chip -->
+            <g stroke="#0071e3" stroke-width="1" opacity="0.5">
+              <polyline points="90,250 60,250 60,200 45,200"/>
+              <polyline points="130,210 130,180 100,180 100,165"/>
+              <polyline points="170,250 200,250 200,200 215,200"/>
+              <polyline points="130,290 130,330 160,330 160,355"/>
+            </g>
+            <text x="130" y="430" text-anchor="middle" font-family="system-ui" font-size="13" font-weight="600" fill="rgba(255,255,255,0.8)">Nova A17 Pro</text>
+            <text x="130" y="448" text-anchor="middle" font-family="system-ui" font-size="10" fill="rgba(255,255,255,0.4)">Next-generation silicon</text>
+            <rect x="100" y="488" width="60" height="4" rx="2" fill="rgba(255,255,255,0.2)"/>
+          </svg>
+          <div class="feature-glow feature-glow-blue"></div>
+        </div>
+      </div>
+    </article>
+
+    <!-- Feature 3: Camera -->
+    <article class="feature-block feature-right" data-feature="camera">
+      <div class="feature-visual">
+        <div class="feature-phone-container">
+          <svg class="feature-phone-svg" viewBox="0 0 260 520" xmlns="http://www.w3.org/2000/svg" aria-label="Camera feature illustration">
+            <defs>
+              <radialGradient id="camBokeh1" cx="40%" cy="35%" r="30%">
+                <stop offset="0%" style="stop-color:#f0e68c;stop-opacity:0.7"/>
+                <stop offset="100%" style="stop-color:#f0e68c;stop-opacity:0"/>
+              </radialGradient>
+              <radialGradient id="camBokeh2" cx="70%" cy="65%" r="25%">
+                <stop offset="0%" style="stop-color:#ff7f7f;stop-opacity:0.5"/>
+                <stop offset="100%" style="stop-color:#ff7f7f;stop-opacity:0"/>
+              </radialGradient>
+              <linearGradient id="camBg" x1="0%" y1="0%" x2="100%" y2="100%">
+                <stop offset="0%" style="stop-color:#0d0d0d"/>
+                <stop offset="100%" style="stop-color:#1a1a1a"/>
+              </linearGradient>
+            </defs>
+            <rect x="3" y="3" width="254" height="514" rx="44" fill="#1c1c1e"/>
+            <rect x="12" y="12" width="236" height="496" rx="36" fill="#0d0d0e"/>
+            <rect x="15" y="15" width="230" height="490" rx="34" fill="url(#camBg)"/>
+            <rect x="90" y="22" width="80" height="22" rx="11" fill="#000"/>
+            <!-- Photo scene -->
+            <circle cx="80" cy="170" r="40" fill="url(#camBokeh1)"/>
+            <circle cx="180" cy="300" r="35" fill="url(#camBokeh2)"/>
+            <!-- Subject silhouette -->
+            <ellipse cx="130" cy="310" rx="55" ry="90" fill="rgba(255,255,255,0.05)"/>
+            <circle cx="130" cy="210" r="35" fill="rgba(255,255,255,0.08)"/>
+            <!-- Focus square -->
+            <rect x="100" y="185" width="60" height="60" rx="2" fill="none" stroke="rgba(255,220,0,0.7)" stroke-width="1.5"/>
+            <line x1="100" y1="195" x2="105" y2="195" stroke="rgba(255,220,0,0.7)" stroke-width="1.5"/>
+            <line x1="100" y1="185" x2="100" y2="190" stroke="rgba(255,220,0,0.7)" stroke-width="1.5"/>
+            <line x1="155" y1="185" x2="160" y2="185" stroke="rgba(255,220,0,0.7)" stroke-width="1.5"/>
+            <line x1="160" y1="185" x2="160" y2="190" stroke="rgba(255,220,0,0.7)" stroke-width="1.5"/>
+            <line x1="100" y1="240" x2="100" y2="245" stroke="rgba(255,220,0,0.7)" stroke-width="1.5"/>
+            <line x1="100" y1="245" x2="105" y2="245" stroke="rgba(255,220,0,0.7)" stroke-width="1.5"/>
+            <line x1="155" y1="245" x2="160" y2="245" stroke="rgba(255,220,0,0.7)" stroke-width="1.5"/>
+            <line x1="160" y1="240" x2="160" y2="245" stroke="rgba(255,220,0,0.7)" stroke-width="1.5"/>
+            <!-- Camera UI overlay -->
+            <text x="40" y="120" font-family="system-ui" font-size="10" fill="rgba(255,255,255,0.5)">1x</text>
+            <text x="125" y="420" text-anchor="middle" font-family="system-ui" font-size="13" font-weight="600" fill="rgba(255,255,255,0.8)">48MP Pro Camera</text>
+            <text x="125" y="438" text-anchor="middle" font-family="system-ui" font-size="10" fill="rgba(255,255,255,0.4)">f/1.78 aperture · 4K Cinematic</text>
+            <!-- Shutter button area -->
+            <circle cx="130" cy="470" r="18" fill="none" stroke="rgba(255,255,255,0.4)" stroke-width="2"/>
+            <circle cx="130" cy="470" r="13" fill="rgba(255,255,255,0.15)"/>
+            <rect x="100" y="488" width="60" height="4" rx="2" fill="rgba(255,255,255,0.2)"/>
+          </svg>
+          <div class="feature-glow feature-glow-purple"></div>
+        </div>
+      </div>
+      <div class="feature-text reveal-left">
+        <span class="feature-chip">Camera</span>
+        <h2>Capture Every<br/>Detail.</h2>
+        <p>A pro camera system that transforms the way you shoot. The 48MP main camera with a larger sensor captures stunning detail in every shot. Advanced computational photography makes every image look professional — even in complete darkness.</p>
+        <ul class="feature-list">
+          <li>48MP Main Camera</li>
+          <li>f/1.78 Aperture</li>
+          <li>4K Cinematic Video</li>
+          <li>Night Mode Portrait</li>
+        </ul>
+      </div>
+    </article>
+
+  </section>
+
+  <!-- ===== PRODUCT SHOWCASE ===== -->
+  <section id="showcase" class="showcase" aria-label="Product showcase">
+    <div class="showcase-header reveal-up">
+      <h2>Designed to Impress.</h2>
+      <p>Every angle, every curve — precision-engineered.</p>
+    </div>
+    <div class="showcase-grid">
+
+      <!-- Front view -->
+      <div class="showcase-card reveal-up" style="--delay:0s">
+        <div class="showcase-phone-wrap">
+          <svg viewBox="0 0 200 400" xmlns="http://www.w3.org/2000/svg" aria-label="Nova X Pro front view">
+            <defs>
+              <linearGradient id="scBody1" x1="0%" y1="0%" x2="100%" y2="100%">
+                <stop offset="0%" style="stop-color:#3a3a3c"/>
+                <stop offset="100%" style="stop-color:#1c1c1e"/>
+              </linearGradient>
+              <linearGradient id="scScreen1" x1="0%" y1="0%" x2="60%" y2="100%">
+                <stop offset="0%" style="stop-color:#1c3a5e"/>
+                <stop offset="100%" style="stop-color:#0a0a2e"/>
+              </linearGradient>
+            </defs>
+            <rect x="2" y="2" width="196" height="396" rx="36" fill="url(#scBody1)"/>
+            <rect x="10" y="10" width="180" height="380" rx="30" fill="#0a0a0f"/>
+            <rect x="12" y="12" width="176" height="376" rx="28" fill="url(#scScreen1)"/>
+            <rect x="65" y="17" width="70" height="16" rx="8" fill="#000"/>
+            <circle cx="200" cy="12" r="40" fill="rgba(0,113,227,0.15)"/>
+            <rect x="80" y="375" width="40" height="3" rx="1.5" fill="rgba(255,255,255,0.3)"/>
+          </svg>
+        </div>
+        <p>Front</p>
+      </div>
+
+      <!-- Back view -->
+      <div class="showcase-card reveal-up" style="--delay:0.1s">
+        <div class="showcase-phone-wrap">
+          <svg viewBox="0 0 200 400" xmlns="http://www.w3.org/2000/svg" aria-label="Nova X Pro back view">
+            <defs>
+              <linearGradient id="scBody2" x1="0%" y1="0%" x2="100%" y2="100%">
+                <stop offset="0%" style="stop-color:#e8e8ed"/>
+                <stop offset="100%" style="stop-color:#aeaeb2"/>
+              </linearGradient>
+              <radialGradient id="lensGrad" cx="50%" cy="50%" r="50%">
+                <stop offset="0%" style="stop-color:#3a3a3c"/>
+                <stop offset="60%" style="stop-color:#1c1c1e"/>
+                <stop offset="100%" style="stop-color:#0a0a0a"/>
+              </radialGradient>
+            </defs>
+            <rect x="2" y="2" width="196" height="396" rx="36" fill="url(#scBody2)"/>
+            <!-- Camera module -->
+            <rect x="16" y="20" width="80" height="80" rx="20" fill="#1c1c1e"/>
+            <circle cx="46" cy="46" r="18" fill="url(#lensGrad)"/>
+            <circle cx="46" cy="46" r="14" fill="#0a0a0a"/>
+            <circle cx="46" cy="46" r="8" fill="#1a2a3e"/>
+            <circle cx="43" cy="43" r="2" fill="rgba(255,255,255,0.2)"/>
+            <circle cx="76" cy="46" r="14" fill="url(#lensGrad)"/>
+            <circle cx="76" cy="46" r="10" fill="#0a0a0a"/>
+            <circle cx="76" cy="46" r="6" fill="#1a2a3e"/>
+            <circle cx="46" cy="76" r="14" fill="url(#lensGrad)"/>
+            <circle cx="46" cy="76" r="10" fill="#0a0a0a"/>
+            <circle cx="46" cy="76" r="6" fill="#1a2a3e"/>
+            <!-- Flash -->
+            <circle cx="76" cy="76" r="8" fill="#f5c842"/>
+            <circle cx="76" cy="76" r="5" fill="#fff8dc"/>
+            <!-- Apple logo style mark -->
+            <text x="100" y="230" text-anchor="middle" font-family="system-ui" font-size="18" fill="rgba(0,0,0,0.15)">N</text>
+          </svg>
+        </div>
+        <p>Back</p>
+      </div>
+
+      <!-- Side view -->
+      <div class="showcase-card reveal-up" style="--delay:0.2s">
+        <div class="showcase-phone-wrap">
+          <svg viewBox="0 0 80 400" xmlns="http://www.w3.org/2000/svg" aria-label="Nova X Pro side view">
+            <defs>
+              <linearGradient id="scSide" x1="0%" y1="0%" x2="100%" y2="0%">
+                <stop offset="0%" style="stop-color:#8e8e93"/>
+                <stop offset="30%" style="stop-color:#c7c7cc"/>
+                <stop offset="70%" style="stop-color:#aeaeb2"/>
+                <stop offset="100%" style="stop-color:#636366"/>
+              </linearGradient>
+            </defs>
+            <rect x="10" y="2" width="60" height="396" rx="20" fill="url(#scSide)"/>
+            <!-- Buttons -->
+            <rect x="4" y="100" width="8" height="28" rx="4" fill="#8e8e93"/>
+            <rect x="4" y="140" width="8" height="28" rx="4" fill="#8e8e93"/>
+            <rect x="68" y="120" width="8" height="40" rx="4" fill="#8e8e93"/>
+            <!-- Glass edge -->
+            <rect x="12" y="8" width="4" height="380" rx="2" fill="rgba(255,255,255,0.4)"/>
+          </svg>
+        </div>
+        <p>Side</p>
+      </div>
+
+      <!-- Color: Midnight -->
+      <div class="showcase-card reveal-up" style="--delay:0.3s">
+        <div class="showcase-phone-wrap">
+          <svg viewBox="0 0 200 400" xmlns="http://www.w3.org/2000/svg" aria-label="Nova X Pro Midnight color">
+            <defs>
+              <linearGradient id="scMidnight" x1="0%" y1="0%" x2="100%" y2="100%">
+                <stop offset="0%" style="stop-color:#1d1d1f"/>
+                <stop offset="100%" style="stop-color:#0a0a0a"/>
+              </linearGradient>
+            </defs>
+            <rect x="2" y="2" width="196" height="396" rx="36" fill="url(#scMidnight)"/>
+            <rect x="10" y="10" width="180" height="380" rx="30" fill="#050505"/>
+            <rect x="12" y="12" width="176" height="376" rx="28" fill="#0d0d12"/>
+            <rect x="65" y="17" width="70" height="16" rx="8" fill="#000"/>
+            <rect x="80" y="375" width="40" height="3" rx="1.5" fill="rgba(255,255,255,0.15)"/>
+          </svg>
+        </div>
+        <p>Midnight</p>
+      </div>
+
+      <!-- Color: Starlight -->
+      <div class="showcase-card reveal-up" style="--delay:0.4s">
+        <div class="showcase-phone-wrap">
+          <svg viewBox="0 0 200 400" xmlns="http://www.w3.org/2000/svg" aria-label="Nova X Pro Starlight color">
+            <defs>
+              <linearGradient id="scStarlight" x1="0%" y1="0%" x2="100%" y2="100%">
+                <stop offset="0%" style="stop-color:#f5f5f0"/>
+                <stop offset="100%" style="stop-color:#e8e8e0"/>
+              </linearGradient>
+            </defs>
+            <rect x="2" y="2" width="196" height="396" rx="36" fill="url(#scStarlight)" stroke="#d1d1d6" stroke-width="1"/>
+            <rect x="10" y="10" width="180" height="380" rx="30" fill="#f0f0eb"/>
+            <rect x="12" y="12" width="176" height="376" rx="28" fill="#fafaf8"/>
+            <rect x="65" y="17" width="70" height="16" rx="8" fill="#d1d1d6"/>
+            <rect x="80" y="375" width="40" height="3" rx="1.5" fill="rgba(0,0,0,0.15)"/>
+          </svg>
+        </div>
+        <p>Starlight</p>
+      </div>
+
+      <!-- Color: Blue -->
+      <div class="showcase-card reveal-up" style="--delay:0.5s">
+        <div class="showcase-phone-wrap">
+          <svg viewBox="0 0 200 400" xmlns="http://www.w3.org/2000/svg" aria-label="Nova X Pro Blue color">
+            <defs>
+              <linearGradient id="scBlue" x1="0%" y1="0%" x2="100%" y2="100%">
+                <stop offset="0%" style="stop-color:#3a7bd5"/>
+                <stop offset="100%" style="stop-color:#1a4b99"/>
+              </linearGradient>
+            </defs>
+            <rect x="2" y="2" width="196" height="396" rx="36" fill="url(#scBlue)"/>
+            <rect x="10" y="10" width="180" height="380" rx="30" fill="#1e3f7a"/>
+            <rect x="12" y="12" width="176" height="376" rx="28" fill="#1a3a6e"/>
+            <rect x="65" y="17" width="70" height="16" rx="8" fill="#0d1f3c"/>
+            <rect x="80" y="375" width="40" height="3" rx="1.5" fill="rgba(255,255,255,0.3)"/>
+          </svg>
+        </div>
+        <p>Nova Blue</p>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ===== SPECS ===== -->
+  <section id="specs" class="specs" aria-label="Technical specifications">
+    <div class="specs-header reveal-up">
+      <h2>Every Detail.<br/>Every Spec.</h2>
+    </div>
+    <div class="specs-grid">
+
+      <div class="spec-card reveal-up" style="--delay:0s">
+        <div class="spec-icon" aria-hidden="true">
+          <svg width="32" height="32" viewBox="0 0 32 32" fill="none">
+            <rect x="4" y="1" width="24" height="30" rx="5" stroke="currentColor" stroke-width="1.5"/>
+            <rect x="12" y="4" width="8" height="3" rx="1.5" fill="currentColor"/>
+          </svg>
+        </div>
+        <h3>Display</h3>
+        <p>6.7" Super Retina XDR</p>
+        <span>2796 × 1290 · 460 ppi · 120Hz</span>
+      </div>
+
+      <div class="spec-card reveal-up" style="--delay:0.08s">
+        <div class="spec-icon" aria-hidden="true">
+          <svg width="32" height="32" viewBox="0 0 32 32" fill="none">
+            <rect x="8" y="8" width="16" height="16" rx="3" stroke="currentColor" stroke-width="1.5"/>
+            <line x1="16" y1="2" x2="16" y2="8" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+            <line x1="16" y1="24" x2="16" y2="30" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+            <line x1="2" y1="16" x2="8" y2="16" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+            <line x1="24" y1="16" x2="30" y2="16" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+          </svg>
+        </div>
+        <h3>Chip</h3>
+        <p>Nova A17 Pro</p>
+        <span>6-core CPU · 6-core GPU · 16-core Neural Engine</span>
+      </div>
+
+      <div class="spec-card reveal-up" style="--delay:0.16s">
+        <div class="spec-icon" aria-hidden="true">
+          <svg width="32" height="32" viewBox="0 0 32 32" fill="none">
+            <circle cx="16" cy="10" r="5" stroke="currentColor" stroke-width="1.5"/>
+            <circle cx="8" cy="22" r="5" stroke="currentColor" stroke-width="1.5"/>
+            <circle cx="24" cy="22" r="5" stroke="currentColor" stroke-width="1.5"/>
+          </svg>
+        </div>
+        <h3>Camera</h3>
+        <p>Pro Camera System</p>
+        <span>48MP + 12MP + 12MP · LiDAR Scanner</span>
+      </div>
+
+      <div class="spec-card reveal-up" style="--delay:0.24s">
+        <div class="spec-icon" aria-hidden="true">
+          <svg width="32" height="32" viewBox="0 0 32 32" fill="none">
+            <rect x="10" y="4" width="12" height="20" rx="3" stroke="currentColor" stroke-width="1.5"/>
+            <line x1="10" y1="22" x2="22" y2="22" stroke="currentColor" stroke-width="1.5"/>
+            <line x1="16" y1="24" x2="16" y2="29" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+            <line x1="12" y1="29" x2="20" y2="29" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+          </svg>
+        </div>
+        <h3>Battery</h3>
+        <p>All-Day Battery</p>
+        <span>29 hrs video playback · MagSafe charging</span>
+      </div>
+
+      <div class="spec-card reveal-up" style="--delay:0.32s">
+        <div class="spec-icon" aria-hidden="true">
+          <svg width="32" height="32" viewBox="0 0 32 32" fill="none">
+            <path d="M16 4 C10 4 6 9 6 14 C6 20 12 26 16 28 C20 26 26 20 26 14 C26 9 22 4 16 4 Z" stroke="currentColor" stroke-width="1.5" fill="none"/>
+            <circle cx="16" cy="14" r="4" stroke="currentColor" stroke-width="1.5"/>
+          </svg>
+        </div>
+        <h3>Connectivity</h3>
+        <p>5G & Wi-Fi 6E</p>
+        <span>Bluetooth 5.3 · UWB · NFC</span>
+      </div>
+
+      <div class="spec-card reveal-up" style="--delay:0.4s">
+        <div class="spec-icon" aria-hidden="true">
+          <svg width="32" height="32" viewBox="0 0 32 32" fill="none">
+            <rect x="4" y="8" width="24" height="16" rx="3" stroke="currentColor" stroke-width="1.5"/>
+            <path d="M10 14 L14 18 L22 12" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+        </div>
+        <h3>Storage</h3>
+        <p>Up to 1TB</p>
+        <span>128GB · 256GB · 512GB · 1TB</span>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ===== BUY CTA ===== -->
+  <section id="buy" class="buy-cta" aria-label="Purchase call to action">
+    <div class="buy-bg-blur" aria-hidden="true"></div>
+    <div class="buy-content reveal-up">
+      <p class="buy-eyebrow">Nova X Pro</p>
+      <h2>Upgrade to Nova X Pro Today.</h2>
+      <p class="buy-sub">Starting from <strong>$999</strong> — or $41.62/month for 24 months.</p>
+      <div class="buy-actions">
+        <a href="#" class="btn btn-primary btn-large">Buy Now</a>
+        <a href="#" class="btn btn-ghost btn-large">Compare Models</a>
+      </div>
+      <p class="buy-footnote">Free shipping. Free returns. Two-year warranty.</p>
+    </div>
+  </section>
+
+  <!-- ===== SUPPORT SECTION ===== -->
+  <section id="support" class="support" aria-label="Support resources">
+    <div class="support-header reveal-up">
+      <h2>We're here for you.</h2>
+    </div>
+    <div class="support-cards">
+      <div class="support-card reveal-up" style="--delay:0s">
+        <svg width="36" height="36" viewBox="0 0 36 36" fill="none" aria-hidden="true">
+          <circle cx="18" cy="18" r="15" stroke="currentColor" stroke-width="1.5"/>
+          <path d="M18 12 C15 12 13 14 13 16.5 C13 19 15 20 18 21 L18 24" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+          <circle cx="18" cy="27" r="1.5" fill="currentColor"/>
+        </svg>
+        <h3>Get Help</h3>
+        <p>Find answers to common questions, how-to guides, and troubleshooting steps.</p>
+        <a href="#">Learn More →</a>
+      </div>
+      <div class="support-card reveal-up" style="--delay:0.1s">
+        <svg width="36" height="36" viewBox="0 0 36 36" fill="none" aria-hidden="true">
+          <rect x="4" y="7" width="28" height="22" rx="4" stroke="currentColor" stroke-width="1.5"/>
+          <path d="M12 16 L18 20 L24 16" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+        </svg>
+        <h3>Contact Us</h3>
+        <p>Chat with a Nova Specialist, or schedule a call at a time that works for you.</p>
+        <a href="#">Contact →</a>
+      </div>
+      <div class="support-card reveal-up" style="--delay:0.2s">
+        <svg width="36" height="36" viewBox="0 0 36 36" fill="none" aria-hidden="true">
+          <path d="M8 28 L8 12 C8 10 10 8 12 8 L24 8 C26 8 28 10 28 12 L28 24 C28 26 26 28 24 28 Z" stroke="currentColor" stroke-width="1.5"/>
+          <line x1="13" y1="15" x2="23" y2="15" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+          <line x1="13" y1="19" x2="20" y2="19" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+        </svg>
+        <h3>Community</h3>
+        <p>Ask questions and connect with millions of Nova users worldwide.</p>
+        <a href="#">Explore →</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="footer" role="contentinfo">
+    <div class="footer-inner">
+      <div class="footer-top">
+        <div class="footer-brand">
+          <span class="footer-logo">Nova</span>
+          <p>Innovation in Every Detail.</p>
+        </div>
+        <nav class="footer-nav" aria-label="Footer navigation">
+          <div class="footer-col">
+            <h4>Products</h4>
+            <a href="#">Nova X Pro</a>
+            <a href="#">Nova X</a>
+            <a href="#">Nova Buds</a>
+            <a href="#">Nova Watch</a>
+          </div>
+          <div class="footer-col">
+            <h4>Shop</h4>
+            <a href="#">Buy</a>
+            <a href="#">Compare</a>
+            <a href="#">Trade In</a>
+            <a href="#">Financing</a>
+          </div>
+          <div class="footer-col">
+            <h4>Company</h4>
+            <a href="#">About</a>
+            <a href="#">Newsroom</a>
+            <a href="#">Careers</a>
+            <a href="#">Investors</a>
+          </div>
+          <div class="footer-col">
+            <h4>Support</h4>
+            <a href="#">Get Help</a>
+            <a href="#">Community</a>
+            <a href="#">Contact Us</a>
+            <a href="#">Privacy</a>
+          </div>
+        </nav>
+      </div>
+      <div class="footer-bottom">
+        <p>Copyright &copy; 2026 Nova Inc. All rights reserved.</p>
+        <div class="footer-legal">
+          <a href="#">Privacy Policy</a>
+          <a href="#">Terms of Use</a>
+          <a href="#">Accessibility</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
